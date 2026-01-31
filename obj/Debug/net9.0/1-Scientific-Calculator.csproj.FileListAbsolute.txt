@@ -1,0 +1,15 @@
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\bin\Debug\net9.0\1-Scientific-Calculator.exe
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\bin\Debug\net9.0\1-Scientific-Calculator.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.sourcelink.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\refint\1-Scientific-Calculator.dll
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\bin\Debug\net9.0\1-Scientific-Calculator.deps.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\bin\Debug\net9.0\1-Scientific-Calculator.runtimeconfig.json
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\bin\Debug\net9.0\1-Scientific-Calculator.pdb
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\1-Scientific-Calculator.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\ITS-TASKS\1-Scientific-Calculator\obj\Debug\net9.0\ref\1-Scientific-Calculator.dll
